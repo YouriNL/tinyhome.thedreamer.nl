@@ -173,12 +173,12 @@ PLATFORMS
 DEPENDENCIES
   jekyll (~> 4.4.1)
   jekyll-archives
-  jekyll-feed (~> 0.17)
+  jekyll-feed
   jekyll-paginate
   jekyll-seo-tag
   jekyll-sitemap
-  jekyll-timeago (~> 0.15.0)
-  minima (~> 2.5)
+  jekyll-timeago
+  minima
 
 RUBY VERSION
    ruby 3.4.1p0
