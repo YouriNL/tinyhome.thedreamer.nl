@@ -22,6 +22,8 @@ sass:
   sass_dir: _sass
   style: :compressed
 
+remote_theme: "jekyll/minima@1e8a445"
+
 # Authors
 authors:
   youri:
